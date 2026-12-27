@@ -1,0 +1,16 @@
+name: MoneyRankShop
+version: 1.0.0
+main: com.craftserver.moneyrankshop.MoneyRankShop
+api-version: '1.21'
+author: CraftServer
+website: https://github.com/
+softdepend: [Vault, LuckPerms]
+commands:
+  srankshop:
+    description: Open the temporary money rank shop
+    usage: /srankshop [admin|reload|give|remove|history]
+permissions:
+  moneyrankshop.use:
+    default: true
+  moneyrankshop.admin:
+    default: op

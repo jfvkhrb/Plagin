@@ -1,0 +1,69 @@
+# MoneyRankShop - rank purchases are tracked independently for each Bukkit world.
+settings:
+  currency-symbol: '$'
+  confirm-purchase: true
+  # The LuckPerms group must already exist.
+  # LuckPerms receives an expiring inheritance node with world=<world-name> context.
+  world-context-key: world
+  expiry-check-interval-seconds: 60
+  shop-title: '&8✦ &aRank Shop'
+  duration-title: '&8Choose duration'
+  confirm-title: '&8Confirm purchase'
+  default-group: 'default'
+
+ranks:
+  vip:
+    display-name: '&a&lVIP'
+    material: EMERALD
+    description:
+      - '&7A great start for your journey.'
+      - '&eChoose a duration to continue.'
+    luckperms-group: vip
+    enabled: true
+    prices:
+      1: 10000
+      3: 25000
+      6: 45000
+      12: 80000
+  mvp:
+    display-name: '&b&lMVP'
+    material: DIAMOND
+    description:
+      - '&7A premium server rank.'
+      - '&eChoose a duration to continue.'
+    luckperms-group: mvp
+    enabled: true
+    prices:
+      1: 20000
+      3: 50000
+      6: 90000
+      12: 150000
+  pro:
+    display-name: '&6&lPRO'
+    material: GOLD_INGOT
+    description:
+      - '&7For experienced players.'
+    luckperms-group: pro
+    enabled: true
+    prices:
+      1: 30000
+      3: 75000
+      6: 135000
+      12: 220000
+
+messages:
+  prefix: '&8[&aRankShop&8] '
+  no-permission: '&cYou do not have permission.'
+  player-only: '&cOnly players can use this command.'
+  economy-missing: '&cVault economy was not found. Contact an administrator.'
+  luckperms-missing: '&cLuckPerms was not found. Contact an administrator.'
+  no-ranks: '&cNo ranks are currently available.'
+  insufficient-funds: '&cYou need &e{price}&c. Your balance: &e{balance}'
+  purchase-success: '&aYou purchased &f{rank} &afor &e{months} month(s) &ain world &f{world}&a.'
+  purchase-failed: '&cPurchase could not be completed. No money was taken.'
+  expired: '&eYour &f{rank} &erank has expired in world &f{world}&e.'
+  already-processing: '&eYour purchase is already being processed.'
+  invalid-rank: '&cThat rank is not available.'
+  invalid-duration: '&cThat duration is not available.'
+  reloaded: '&aConfiguration reloaded.'
+  usage: '&eUsage: /srankshop [admin|reload|give|remove|history]'
